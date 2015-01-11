@@ -1,1 +1,1 @@
-Welcome to the RemoteEducation wiki!
+Welcome to the EEducation wiki!
